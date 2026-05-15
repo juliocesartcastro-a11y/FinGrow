@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinGrow | Dashboard</title>
+  <meta name="description" content="Dashboard financeiro da FinGrow com dados personalizados.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+  <div class="dashboard-layout">
+    <!-- Sidebar lateral -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-mark">F</div>
+        <span class="brand-name">FinGrow</span>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="#resumo">Resumo</a>
+        <a href="#metas">Metas</a>
+        <a href="#simulador-dashboard">Simulador</a>
+        <a href="index.html">Sair</a>
+      </nav>
+    </aside>
+
+    <!-- Área principal -->
+    <main class="main-panel">
+      <header class="topbar">
+        <button class="sidebar-toggle" id="sidebarToggle" aria-label="Abrir menu">☰</button>
+
+        <div>
+          <span class="section-label">Dashboard financeiro</span>
+          <h1 id="welcomeTitle">Bem-vindo à sua jornada</h1>
+          <p id="welcomeSubtitle">Seu painel será personalizado com seus dados.</p>
+        </div>
+
+        <a href="setup.html" class="btn secondary topbar-btn">Editar dados</a>
+      </header>
+
+      <section id="resumo" class="section dashboard-section">
+        <div class="grid stats-grid">
+          <article class="stat-card">
+            <span>Saldo</span>
+            <strong id="saldoCard">R$ 0,00</strong>
+            <small id="saldoCardInfo">Baseado na sua renda e gastos.</small>
+          </article>
+
+          <article class="stat-card">
+            <span>Gastos</span>
+            <strong id="gastosCard">R$ 0,00</strong>
+            <small>Saídas mensais cadastradas.</small>
+          </article>
+
+          <article class="stat-card">
+            <span>Economia</span>
+            <strong id="economiaCard">R$ 0,00</strong>
+            <small>Potencial mensal para investir.</small>
+          </article>
+
+          <article class="stat-card">
+            <span>Investimentos</span>
+            <strong id="investimentosCard">R$ 0,00</strong>
+            <small>Seu patrimônio atual.</small>
+          </article>
+        </div>
+      </section>
+
+      <section id="metas" class="section dashboard-section split-dashboard">
+        <article class="panel-card">
+          <div class="panel-header">
+            <span class="section-label">Metas financeiras</span>
+            <h2>Seu objetivo principal</h2>
+          </div>
+
+          <div class="goal-block">
+            <div class="goal-line">
+              <span>Meta definida</span>
+              <strong id="metaCard">R$ 0,00</strong>
+            </div>
+            <div class="goal-line">
+              <span>Progresso atual</span>
+              <strong id="progressoMeta">0%</strong>
+            </div>
+          </div>
+
+          <div class="progress-track">
+            <div class="progress-fill" id="goalProgress"></div>
+          </div>
+
+          <p id="motivationMessage" class="motivation-text">
+            Configure seus dados para ver sua motivação personalizada.
+          </p>
+        </article>
+
+        <article class="panel-card">
+          <div class="panel-header">
+            <span class="section-label">Perfil</span>
+            <h2>Seu estilo de investimento</h2>
+          </div>
+
+          <div class="profile-box">
+            <strong id="nomeUsuario">Usuário</strong>
+            <p id="perfilUsuario">Perfil não configurado.</p>
+            <p id="resumoUsuario">Complete o setup para carregar seus dados.</p>
+          </div>
+        </article>
+      </section>
+
+      <section id="simulador-dashboard" class="section dashboard-section">
+        <article class="panel-card">
+          <div class="panel-header">
+            <span class="section-label">Simulador de renda passiva</span>
+            <h2>Projete seu patrimônio com juros compostos</h2>
+          </div>
+
+          <form id="simulatorFormDashboard" class="form-grid">
+            <div class="form-group">
+              <label for="aporteDash">Aporte mensal</label>
+              <input type="number" id="aporteDash" name="aporteDash" min="0" step="0.01">
+            </div>
+
+            <div class="form-group">
+              <label for="anosDash">Anos investindo</label>
+              <input type="number" id="anosDash" name="anosDash" min="0" step="1">
+            </div>
+
+            <div class="form-group">
+              <button type="submit" class="btn primary full-width">Calcular projeção</button>
+            </div>
+          </form>
+
+          <div class="results-grid dashboard-results">
+            <div class="result-box">
+              <span>Patrimônio acumulado</span>
+              <strong id="patrimonioDash">R$ 0,00</strong>
+            </div>
+            <div class="result-box">
+              <span>Renda passiva estimada/ano</span>
+              <strong id="rendaAnualDash">R$ 0,00</strong>
+            </div>
+            <div class="result-box">
+              <span>Renda passiva estimada/mês</span>
+              <strong id="rendaMensalDash">R$ 0,00</strong>
+            </div>
+          </div>
+
+          <p class="small-note">
+            O cálculo usa aportes mensais, prazo em anos e uma taxa anual fixa para simulação.
+          </p>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

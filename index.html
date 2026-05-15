@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinGrow | Educação Financeira</title>
+  <meta name="description" content="FinGrow é uma plataforma de educação financeira para conquistar liberdade financeira e construir renda passiva.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Barra superior com marca e navegação -->
+  <header class="navbar">
+    <div class="brand">
+      <div class="brand-mark">F</div>
+      <span class="brand-name">FinGrow</span>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#beneficios">Benefícios</a>
+      <a href="#sobre">Educação financeira</a>
+      <a href="#simulador">Simulador</a>
+      <a class="nav-cta" href="login.html">Entrar</a>
+    </nav>
+  </header>
+
+  <!-- Hero principal -->
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="hero-badge">Educação financeira com visual premium</span>
+        <h1>Construa sua liberdade financeira um passo de cada vez.</h1>
+        <p>
+          Organize sua vida financeira, acompanhe metas e simule crescimento patrimonial
+          com uma experiência limpa, moderna e inspirada em fintechs reais.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="login.html">Começar agora</a>
+          <a class="btn secondary" href="#simulador">Testar simulador</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="floating-card card-top">
+          <span>Patrimônio projetado</span>
+          <strong>R$ 248.000</strong>
+        </div>
+        <div class="floating-card card-middle">
+          <span>Meta em andamento</span>
+          <strong>72%</strong>
+        </div>
+        <div class="floating-card card-bottom">
+          <span>Renda passiva</span>
+          <strong>R$ 8.120/ano</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section id="beneficios" class="section container">
+      <div class="section-header">
+        <span class="section-label">Benefícios</span>
+        <h2>Ferramentas para transformar organização em progresso.</h2>
+        <p>Recursos simples, visuais e funcionais para acompanhar sua evolução financeira com mais clareza.</p>
+      </div>
+
+      <div class="grid benefits-grid">
+        <article class="info-card">
+          <div class="icon-circle">01</div>
+          <h3>Clareza financeira</h3>
+          <p>Visualize saldo, gastos, economia e investimentos em um só lugar.</p>
+        </article>
+
+        <article class="info-card">
+          <div class="icon-circle">02</div>
+          <h3>Metas reais</h3>
+          <p>Acompanhe sua jornada com barra de progresso e objetivos personalizados.</p>
+        </article>
+
+        <article class="info-card">
+          <div class="icon-circle">03</div>
+          <h3>Renda passiva</h3>
+          <p>Simule aportes mensais e veja o impacto dos juros compostos ao longo do tempo.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sobre educação financeira -->
+    <section id="sobre" class="section section-soft">
+      <div class="container split-section">
+        <div>
+          <span class="section-label">Educação financeira</span>
+          <h2>Aprender a lidar com dinheiro é construir liberdade no tempo certo.</h2>
+          <p>
+            A educação financeira ajuda a criar hábitos sólidos, tomar decisões mais conscientes
+            e construir patrimônio com constância. O FinGrow foi pensado para tornar esse processo
+            mais simples, bonito e motivador.
+          </p>
+        </div>
+
+        <div class="quote-card">
+          <p>
+            “Pequenas escolhas repetidas com disciplina se tornam grandes resultados ao longo do tempo.”
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Simulador financeiro da landing page -->
+    <section id="simulador" class="section container">
+      <div class="section-header">
+        <span class="section-label">Simulador financeiro</span>
+        <h2>Simule seu crescimento com juros compostos.</h2>
+        <p>Informe um aporte mensal e um período de investimento para estimar seu patrimônio futuro.</p>
+      </div>
+
+      <div class="simulator-card">
+        <form id="simulatorForm" class="form-grid">
+          <div class="form-group">
+            <label for="aporte">Aporte mensal</label>
+            <input type="number" id="aporte" name="aporte" min="0" step="0.01">
+          </div>
+
+          <div class="form-group">
+            <label for="anos">Anos investindo</label>
+            <input type="number" id="anos" name="anos" min="0" step="1">
+          </div>
+
+          <div class="form-group">
+            <button type="submit" class="btn primary full-width">Calcular projeção</button>
+          </div>
+        </form>
+
+        <div class="results-grid">
+          <div class="result-box">
+            <span>Patrimônio acumulado</span>
+            <strong id="patrimonio">R$ 0,00</strong>
+          </div>
+          <div class="result-box">
+            <span>Renda passiva estimada/ano</span>
+            <strong id="rendaAnual">R$ 0,00</strong>
+          </div>
+          <div class="result-box">
+            <span>Renda passiva estimada/mês</span>
+            <strong id="rendaMensal">R$ 0,00</strong>
+          </div>
+        </div>
+
+        <p class="small-note">
+          Cálculo ilustrativo com taxa anual fixa usada apenas para simulação.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand footer-brand">
+        <div class="brand-mark">F</div>
+        <span class="brand-name">FinGrow</span>
+      </div>
+      <p>Plataforma de educação financeira para planejar, crescer e construir liberdade.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

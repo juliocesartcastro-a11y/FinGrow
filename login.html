@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinGrow | Login</title>
+  <meta name="description" content="Acesse sua conta FinGrow e continue sua jornada financeira.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+  <main class="auth-page">
+    <section class="auth-card">
+      <div class="auth-brand">
+        <div class="brand-mark">F</div>
+        <span class="brand-name">FinGrow</span>
+      </div>
+
+      <div class="auth-copy">
+        <span class="section-label">Bem-vindo de volta</span>
+        <h1>Acesse sua jornada financeira</h1>
+        <p>
+          Entre para configurar seus dados, acompanhar metas e visualizar seu progresso
+          com uma experiência elegante e responsiva.
+        </p>
+      </div>
+
+      <form id="loginForm" class="auth-form">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="senha">Senha</label>
+          <input type="password" id="senha" name="senha" required>
+        </div>
+
+        <button type="submit" class="btn primary full-width">Entrar</button>
+        <button type="button" id="createAccount" class="btn secondary full-width">Criar conta</button>
+      </form>
+
+      <p class="small-note center">
+        Após entrar, você será levado para a configuração inicial dos seus dados.
+      </p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
